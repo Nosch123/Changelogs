@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>XYLO HUB Changelog</title>
+  <style>
+    :root {
+      --accent: #79a7ff;
+      --text: #eaf2ff;
+      --black: #000000;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      height: 100%;
+    }
+
+    body {
+      font-family: Inter, system-ui, sans-serif;
+      background: url(https://i.imgur.com/PWQKB8d.gif) no-repeat center center/cover;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: var(--text);
+      gap: 20px;
+      padding: 20px;
+      position: relative;
+      min-height: 100vh;
+    }
+
+    .headline {
+      font-size: 22px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      user-select: none;
+      text-align: center;
+      max-width: 420px;
+    }
+
+    .glass-card {
+      width: 420px;
+      max-height: 500px;
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(15px) saturate(120%);
+      -webkit-backdrop-filter: blur(15px) saturate(120%);
+      border-radius: 20px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow:
+        0 8px 32px rgba(0, 0, 0, 0.25),
+        inset 0 1px 0 rgba(255, 255, 255, 0.3),
+        inset 0 -1px 0 rgba(255, 255, 255, 0.05);
+      padding: 30px 40px;
+      text-align: left;
+      position: relative;
+      overflow-y: auto;
+      scrollbar-width: thin;
+      scrollbar-color: var(--text) transparent;
+    }
+
+    /* Scrollbar Styles für Webkit */
+    .glass-card::-webkit-scrollbar {
+      width: 8px;
+    }
+    .glass-card::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    .glass-card::-webkit-scrollbar-thumb {
+      background-color: var(--accent);
+      border-radius: 10px;
+      border: 2px solid transparent;
+      background-clip: content-box;
+    }
+
+    .glass-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 1px;
+      background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.8),
+        transparent
+      );
+    }
+
+    .glass-card::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 1px; height: 100%;
+      background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.8),
+        transparent,
+        rgba(255, 255, 255, 0.3)
+      );
+    }
+
+    .changelog-entry {
+      margin-bottom: 24px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+      padding-bottom: 12px;
+    }
+
+    .version {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      user-select: none;
+    }
+
+    .date {
+      font-size: 13px;
+      color: rgba(234, 242, 255, 0.6);
+      margin-bottom: 10px;
+      user-select: none;
+    }
+
+    .changes {
+      font-size: 16px;
+      line-height: 1.4;
+      color: var(--text);
+      white-space: pre-line;
+    }
+
+    /* Discord Button */
+    .discord-button-fixed {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      padding: 10px 24px;
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-radius: 15px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+      color: var(--text);
+      font-weight: 700;
+      font-size: 1.3rem;
+      text-decoration: none;
+      cursor: pointer;
+      user-select: none;
+      white-space: nowrap;
+      z-index: 9999;
+      transition: background 0.25s ease, transform 0.25s ease;
+    }
+    .discord-button-fixed:hover {
+      background: rgba(255, 255, 255, 0.3);
+      transform: translateX(-50%) scale(1.05);
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="headline">
+    XYLO HUB V0.2 – Changelog
+  </div>
+
+  <div class="glass-card" role="region" aria-label="Changelog Einträge">
+    <div class="changelog-entry">
+      <div class="version">Version 0.2</div>
+      <div class="date">2025-08-10</div>
+      <div class="changes">
+        • +WALKSPEED SLIDER
+        • +JUMP POWER SLIDER
+        • +AURA FARMING TOGGLE (VISUAL)
+        • +INVINCIBILITY TOGGLE (VISUAL)
+        • +NoClip
+        • +FLY TOGGLE
+        • +FLY SPEED SLIDER
+      </div>
+    </div>
+
+  <a href="https://discord.gg/CGhfrXQ3nw" target="_blank" rel="noopener noreferrer" class="discord-button-fixed" aria-label="Discord Server beitreten">
+    Join Discord
+  </a>
+
+</body>
+</html>
